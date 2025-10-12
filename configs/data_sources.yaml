@@ -1,0 +1,43 @@
+
+cicids2017:
+  kind: "cicids2017"
+  mirrors:
+    - name: "hf_monday"
+      url: "https://huggingface.co/datasets/bvk/CICIDS-2017/resolve/main/monday.csv"
+      sha256: null
+    - name: "hf_tuesday"
+      url: "https://huggingface.co/datasets/bvk/CICIDS-2017/resolve/main/tuesday.csv"
+      sha256: null
+    - name: "hf_wednesday"
+      url: "https://huggingface.co/datasets/bvk/CICIDS-2017/resolve/main/wednesday.csv"
+      sha256: null
+    - name: "hf_thursday"
+      url: "https://huggingface.co/datasets/bvk/CICIDS-2017/resolve/main/thursday.csv"
+      sha256: null
+    - name: "hf_friday"
+      url: "https://huggingface.co/datasets/bvk/CICIDS-2017/resolve/main/friday.csv"
+      sha256: null
+  fallbacks:
+    - name: "unb_generated_flows_zip"
+      url: "http://205.174.165.80/CICDataset/CIC-IDS-2017/Dataset/CIC-IDS-2017/CSVs/GeneratedLabelledFlows.zip"
+      sha256: null
+    - name: "unb_ml_csv_zip"
+      url: "http://205.174.165.80/CICDataset/CIC-IDS-2017/Dataset/CIC-IDS-2017/CSVs/MachineLearningCSV.zip"
+      sha256: null
+
+nsl_kdd:
+  kind: "nsl-kdd"
+  mirrors:
+    - name: "zenodo_kddtrain_plus"
+      url: "https://zenodo.org/records/3768048/files/KDDTrain%2B.txt?download=1"
+      sha256: null
+    - name: "zenodo_kddtest_plus"
+      url: "https://zenodo.org/records/3768048/files/KDDTest%2B.txt?download=1"
+      sha256: null
+  fallbacks:
+    - name: "gh_kddtrain_plus"
+      url: "https://raw.githubusercontent.com/jmnwong/NSL-KDD-Dataset/master/KDDTrain%2B.txt"
+      sha256: null
+    - name: "gh_kddtest_plus"
+      url: "https://raw.githubusercontent.com/jmnwong/NSL-KDD-Dataset/master/KDDTest%2B.txt"
+      sha256: null
